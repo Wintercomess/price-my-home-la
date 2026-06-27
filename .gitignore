@@ -1,0 +1,10 @@
+# data is reproducible from download_data.py -- do not commit it
+la_homes_raw.csv
+*.csv
+# generated artifacts
+figures/
+# python / jupyter cruft
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
